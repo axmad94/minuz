@@ -1,0 +1,387 @@
+@import url(/fonts/montserrat.css);
+.navbar a{
+    color:#000 !important;
+    text-transform: uppercase !important;
+    font-weight: bold !important;
+    font-size: 0.98em;
+}
+.navbar a:hover{
+    color:blue !important;
+}
+.relative {
+    position: relative;
+}
+.searchFrom{
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+    background: #fff;
+    display: none;
+}
+.searchFrom input{
+    display: inline-block;
+    border: none;
+
+    height: 39px;
+    width: 90%;
+    outline: none;
+}
+#showForm{
+    display: inline-block;
+    height: 39px;
+    width: 39px;
+    background: #E7E7E7;
+}
+.bgWhite{
+    background: #fff !important;
+}
+.langSwitch{
+    display: flex;
+    position: relative;
+    align-items: center;
+    background: #E7E7E7;
+    padding-left:10px;
+    padding-right:45px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.pastga{
+    position: absolute;
+    right: 0px;
+    top: 0px;
+    height: 39px;
+    width: 39px;
+    background: #f0f0f0;
+    border-radius: 50px;
+}
+.borRadBotNon{
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+}
+.langs{
+    display: none;
+    position: absolute;
+    left: 0px;
+    width: 100%;
+    top:39px;
+    list-style-type: none;
+    padding: 5px 10px;
+    background: #f5f5f5;
+    border:1px solid #E7E7E7;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    z-index: 2;
+}
+#arrowDown{
+    transition: transform 0.3s;
+}
+.spinner{
+    transform:rotate(180deg)
+}
+.loader{
+    position: absolute;
+    left: 0;
+    top:0;
+    width: 100%;
+    height: 100vh;
+    z-index: 9999;
+}
+.loader i{
+    font-size: 5em;
+}
+.title{
+    font-family: "Montserrat" !important;
+    font-size: 18px;
+    font-weight: bold;
+}
+.title:before{
+    content: "";
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    background: #fff;
+    border: 4px solid #17206A;
+    margin-right: 6px;
+    box-sizing: border-box;
+    border-radius: 50%;
+}
+.shrift{
+  font-family: "Montserrat" !important;  
+}
+.meta{
+    color:#8F8F8F;
+    font-family: "Montserrat" !important;
+    font-size: 12px;
+}
+.hoverBlue:hover{
+color:blue !important;
+}
+.lineNone:hover{
+    text-decoration: none;
+}
+.more{
+    position: relative;
+    border-left: 2px solid blue;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    padding-left: 21px;
+    height: 70px;
+    background: #f0f0f0;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+.more span{
+    font-weight: 600;
+}
+.more:after{
+    content:"→";
+    top:3%;
+    right:5%;
+    color:#000;
+    position: absolute;
+    font-size: 2.5em;
+}
+.hoverUnder:hover{
+    text-decoration: underline !important;
+}
+.rel{
+    position: relative;
+}
+.catname{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    font-size: 12px;
+    color:#fff;
+    background: blue;
+    padding: 3px 20px;
+}
+.interImg{
+    height: 175px;
+    position: relative;
+}
+.interImg img{
+    position: absolute;
+    top:-20px;
+    left:-20px;
+    height: 100%;
+    box-shadow: 10px 10px 0px 0px rgba(0,13,255,1);
+}
+.inter{
+    position: absolute;
+    transform: rotate(-90deg);
+    color:#ccc;
+    right:-40px;
+    top:60px;
+    font-size: 2.2em;
+    margin:0;
+    font-weight: 600;
+}
+.img{
+    width: 100%;
+    width: 100%;
+}
+.owl-next{
+    position: absolute;
+    right: -15px;
+    top:40%;
+    width: 30px;
+    height: 30px;
+    background: #fff !important;
+    border-radius: 50%;
+    box-shadow: 0px 0px 5px -2px rgba(0,0,0,0.61);
+}
+.owl-prev{
+    position: absolute;
+    left: -15px;
+    top:40%;
+    width: 30px;
+    height: 30px;
+    background: #fff !important;
+    border-radius: 50%;
+    box-shadow: 0px 0px 5px -2px rgba(0,0,0,0.61);
+}
+.bigImg{
+    position: relative;
+    height: 394px;
+    overflow: hidden;
+    background: #000;
+    display: block;
+}
+.bigImg img{
+    transition: 0.5s;
+    opacity: 0.5;
+}
+.bigImg:hover>img{
+    transform: scale(1.1);
+}
+.play {
+    position: absolute;
+    top:40%;
+    left:44%;
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    border: 1px solid #fff;
+    background: rgb(0, 95, 247,0.4);
+
+}
+.play .icon{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    color:#fff;
+    font-size: 2em;
+}
+.icon i{
+    position: absolute;
+    top:30%;
+    left: 35%;
+}
+.icon i.cam{
+    position: absolute;
+    top:30%;
+    left: 26%;
+}
+.imgTitle{
+    color: #fff;
+    position: absolute;
+    bottom: 0;
+    padding: 10px;
+}
+
+.smImg{
+    position: relative;
+    height: 197px;
+    overflow: hidden;
+    background: #000;
+    display: block;
+}
+.smImg img{
+    transition: 0.5s;
+    opacity: 0.5;
+}
+.smImg:hover>img{
+    transform: scale(1.1);
+}
+.smImg .play {
+    position: absolute;
+    top:40%;
+    left:44%;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1px solid #fff;
+    background: rgb(0, 95, 247,0.4);
+
+}
+.smImg .play .icon{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    color:#fff;
+    font-size: 1em;
+}
+.icon i{
+    position: absolute;
+    top:30%;
+    left: 35%;
+}
+.smImg.icon i.cam{
+    position: absolute;
+    top:30%;
+    left: 26%;
+}
+.smImg.imgTitle{
+    color: #fff;
+    position: absolute;
+    bottom: 0;
+    padding: 10px;
+}
+.kunApp{
+    position: relative;
+    height: 100% !important;
+}
+
+.appLogo{
+    position: absolute;
+    z-index: 1;
+    left: 23%;
+    top: 80px;
+    background: #fff;
+    padding: 20px 40px;
+}
+.appText{
+    position: absolute;
+    top:80px;
+    left: 35.3%;
+    width:26.8%;
+}
+.appText h3{
+    color:blue;
+}
+.appStore{
+    position: absolute;
+    left: 69%;
+    top:90px;
+}
+.googlePlay{
+    position: absolute;
+    left: 83%;
+    top:90px;
+}
+.top-foot{
+    background: #1C2680;
+    height: 55px;
+}
+.footer{
+    background: #17206a;
+    padding:30px 0;
+}
+.footer-menu a{
+    color:#fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+.footer-menu a:hover{
+    text-decoration: underline;
+}
+.footer-menu li{
+    display: inline-block;
+    margin:0 10px;
+    font-size: 1em;
+}
+.footer-gazal p{
+    color:#fff;
+    font-size: 0.8em;
+}
+.social li{
+    display: inline-block;
+    padding:2px 10px;
+    position: relative;
+    top:0;
+    transition: 0.3s;
+}
+.social *{
+    color:#f0f0f0;
+}
+.social li:hover{
+    top:-4px;
+}
+.up{
+    display: inline-block;
+    position: fixed;
+    right:20px;
+    bottom: 50px;
+    padding:5px 10px;
+    background: #4c59d3;
+}
+.up *{
+    font-size: 1.1em;
+    color:#fff;
+}
+.up:hover{
+        background: #909bff;
+
+}

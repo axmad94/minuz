@@ -1,0 +1,19 @@
+<b id="time"></b>
+<script>
+    setInterval(function() {
+        var time = new Date();
+        hours = time.getHours()
+        if (hours < 10) {
+            hours = "0" + hours
+        }
+        min = time.getMinutes()
+        if (min < 10) {
+            min = "0" + min
+        }
+        sec = time.getSeconds()
+        if (sec < 10) {
+            sec = "0" + sec
+        }
+        document.getElementById("time").innerHTML = hours + ":" + min + ":" + sec
+    }, 100)
+</script>

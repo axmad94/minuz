@@ -1,0 +1,15 @@
+ $(document).ready(function()
+{
+$(".loader").remove()
+ }                  
+)
+$("#showForm").click(function(){
+    $(".searchFrom").toggle(300)
+    $("i[showIcon]").toggle()
+    $("#showForm").toggleClass("bgWhite")
+})
+$(".langSwitch").click(function(){
+    $(this).toggleClass("borRadBotNon")
+    $(".langs").toggle(100)
+    $("#arrowDown").toggleClass("spinner")
+})
